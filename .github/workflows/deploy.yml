@@ -1,5 +1,5 @@
 name: Deploy StudentHub to GitHub Pages
-
+# GitHub Pages deployment
 on:
   push:
     branches:
